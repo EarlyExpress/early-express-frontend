@@ -1,0 +1,184 @@
+.sidebar {
+  width: 240px;
+  background-color: #1a1a2e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  padding: 20px;
+  border-bottom: 1px solid #333;
+}
+
+.sidebar-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #4a4a6a;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 16px 0;
+}
+
+.nav-item {
+  display: block;
+  padding: 12px 20px;
+  color: #aaa;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.nav-item:hover {
+  background-color: #2a2a4e;
+  color: white;
+}
+
+.nav-item.active {
+  background-color: #3a3a5e;
+  color: white;
+  border-left: 3px solid #6c63ff;
+}
+
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #333;
+}
+
+.user-info {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #1a1a2e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.sidebar-header {
+  padding: 20px;
+  border-bottom: 1px solid #333;
+}
+
+.sidebar-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+}
+
+.section-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #6c63ff;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+/* 섹션 전환 탭 */
+.section-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px;
+  padding: 12px;
+  border-bottom: 1px solid #333;
+}
+
+.section-tab {
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #888;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.section-tab:hover {
+  background-color: #2a2a4e;
+  color: #ccc;
+}
+
+.section-tab.active {
+  background-color: #6c63ff;
+  color: white;
+}
+
+/* 네비게이션 */
+.sidebar-nav {
+  flex: 1;
+  padding: 16px 0;
+  overflow-y: auto;
+}
+
+.nav-item {
+  display: block;
+  padding: 12px 20px;
+  color: #aaa;
+  text-decoration: none;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+  background-color: #2a2a4e;
+  color: white;
+}
+
+.nav-item.active {
+  background-color: #2a2a4e;
+  color: white;
+  border-left-color: #6c63ff;
+}
+
+/* 푸터 */
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #333;
+}
+
+.user-info {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
